@@ -2,12 +2,17 @@
 - List item 1
 - List item 2
   - Sub-item 2.1
+- What's a horrible knot?
 - Help, I'm a noob.
 - Sonix Flasher doesn't detect my keyboard.
 - OpenRGB is not working.
 - VIA is not working.
 - How do I get into the bootloader?
 - What firmware can I use for my Tecware Phantom 87?
+
+#### What's a horrible knot?
+See [this](https://youtu.be/CLnADKgurvc?t=50) video for a video.  See the image below for a summary.
+![image](https://user-images.githubusercontent.com/107945489/186060089-8308e14b-5f1a-427c-9189-c082694f9072.png)
 
 #### Help, I'm a noob.
 Start by installing the QMK MSYS environment and doing 'qmk setup' on the SonixQMK tree as described at https://sonixqmk.github.io/SonixDocs/install/.
