@@ -39,7 +39,7 @@ make git-submodule
 Then recompile the firmware.  Use the json file in the keyboard directory to sideload into VIA/VIAL.
 
 #### How do I get into the bootloader?
-- If you are using QMK, Fn+Esc is the normal way to get into the bootloader.  If it doesn't work, consult your keymap.c file.
+- If you are using QMK, Fn+Esc is the normal way to get into the bootloader.  If it doesn't work, consult your keymap.c file and search for the QK_BOOT or BOOT keycodes.
 - For SN32F248 chips, short pin 3 to ground while plugging the keyboard in.  No lights should turn on, and the Sonix Flasher should indicate the keyboard is in bootloader mode.  Refer to this diagram.
 ![Screenshot from 2022-05-25 13-27-24](https://user-images.githubusercontent.com/107945489/186056481-1e7845b9-d3ef-4016-bbf6-ac647724a032.png)
 
