@@ -16,7 +16,7 @@ Start by installing the QMK MSYS environment and doing 'qmk setup' on the SonixQ
 Keyboard manufacturers change layouts and MCUs used for their keyboards between revision or even with a single revision.  If your keyboard is not recognized by the [Sonix Flasher](https://github.com/SonixQMK/sonix-flasher), then it probably isn't a SONiX keyboard.  Congratulations.
 
 #### OpenRGB is not working.
-- Two things are necessary for OpenRGB to work.  It has to be enabled in rules.mk, and in the OpenRGB software itself.
+- Two things are necessary for OpenRGB to work.  It has to be enabled in the firmware, and in the OpenRGB software itself.
 - Step 1:
 ```
 cd ~/qmk_firmware
