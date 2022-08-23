@@ -11,7 +11,7 @@
 - What firmware can I use for my Tecware Phantom 87?
 
 #### What's a horrible knot?
-See [this](https://youtu.be/CLnADKgurvc?t=50) video for a video.  See the image below for a summary.
+See [this](https://youtu.be/CLnADKgurvc?t=50) video for an explanation.  See the image below for a summary.
 ![image](https://user-images.githubusercontent.com/107945489/186060089-8308e14b-5f1a-427c-9189-c082694f9072.png)
 
 #### Help, I'm a noob.
