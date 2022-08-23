@@ -27,7 +27,7 @@ Edit `rules.mk` in your your keyboard directory and add `OPENRGB_ENABLE = yes`, 
 - Step 2:
 Open OpenRGB, go to the settings tab, and click the QMK settings tab on the left side.
 Enter in your keyboard PID and VID like 0C45 and 5004.
-Restart OpenRGB.
+Save and restart OpenRGB.
 ![image](https://user-images.githubusercontent.com/107945489/186057857-4b435337-1191-41bb-a0dc-462f75dcb9c2.png)
 
 #### VIA is not working.
