@@ -2,4 +2,28 @@
 - List item 1
 - List item 2
   - Sub-item 2.1
-- List item 3
+- Sonix Flasher doesn't detect my keyboard.
+- OpenRGB is not working.
+- VIA is not working.
+
+#### Sonix Flasher doesn't detect my keyboard
+Keyboard manufacturers change layouts and MCUs used for their keyboards between revision or even with a single revision.  If your keyboard is not recognized by the Sonix Flasher(https://github.com/SonixQMK/sonix-flasher), then it probably isn't a SONiX keyboard.  Sorry.
+
+#### OpenRGB is not working.
+- Two things are necessary for OpenRGB to work.  It has to be enabled in rules.mk, and in the OpenRGB software itself.
+- Do the following to get OpenRGB to work:
+```
+cd ~/qmk_firmware
+git checkout sn32_master_openrgb
+make git-submodule
+``` 
+Then edit `rules.mk` in your your keyboard directory and add `OPENRGB_ENABLE = yes`.
+
+#### VIA is not working.
+- If you've compiled a VIA `keymap` and VIA/VIAL hangs when detecting your keyboard, you may need to check out an earlier version of SonixQMK for it to work.  This probably cannot be copy and pasted and still work.
+```
+cd ~/qmk_firmware
+git checkout 96d0671481abb3b9c751a1e35b558a86c55d9d92
+make git-submodule
+```
+Then recompile the firmware.
