@@ -31,7 +31,7 @@ Save and restart OpenRGB.
 ![image](https://user-images.githubusercontent.com/107945489/186057857-4b435337-1191-41bb-a0dc-462f75dcb9c2.png)
 
 #### VIA is not working.
-- If you've compiled a VIA `keymap` and VIA/VIAL hangs when detecting your keyboard, you may need to check out an earlier version of SonixQMK for it to work.  This probably cannot be copy and pasted and still work.
+- If you've compiled a VIA `keymap` and VIA/VIAL hangs when detecting your keyboard, you may need to check out an earlier version of SonixQMK for it to work.
 ```
 cd ~/qmk_firmware
 git checkout 96d0671481abb3b9c751a1e35b558a86c55d9d92
