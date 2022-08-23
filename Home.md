@@ -2,12 +2,16 @@
 - List item 1
 - List item 2
   - Sub-item 2.1
+- Help, I'm a noob.
 - Sonix Flasher doesn't detect my keyboard.
 - OpenRGB is not working.
 - VIA is not working.
 
+#### Help, I'm a noob.
+Start by installing the QMK MSYS environment and doing 'qmk setup' on the SonixQMK tree as described at https://sonixqmk.github.io/SonixDocs/install/.
+
 #### Sonix Flasher doesn't detect my keyboard
-Keyboard manufacturers change layouts and MCUs used for their keyboards between revision or even with a single revision.  If your keyboard is not recognized by the Sonix Flasher(https://github.com/SonixQMK/sonix-flasher), then it probably isn't a SONiX keyboard.  Sorry.
+Keyboard manufacturers change layouts and MCUs used for their keyboards between revision or even with a single revision.  If your keyboard is not recognized by the [Sonix Flasher|https://github.com/SonixQMK/sonix-flasher], then it probably isn't a SONiX keyboard.  Sorry.
 
 #### OpenRGB is not working.
 - Two things are necessary for OpenRGB to work.  It has to be enabled in rules.mk, and in the OpenRGB software itself.
