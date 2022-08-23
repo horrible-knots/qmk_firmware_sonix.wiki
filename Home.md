@@ -48,7 +48,7 @@ Then recompile the firmware.  Use the json file in the keyboard directory to sid
 
 ## How do I get into the bootloader?
 - If you are using QMK, Fn+Esc is the normal way to get into the bootloader.  If it doesn't work, consult your keymap.c file and search for the QK_BOOT or BOOT keycodes.
-- Keychron and other keyboards will have ways of getting into bootloader without opening your keyboard.  The most common is to have nothing at all to help, and apart from that, there maybe two VIAs you can connect together while starting the keyboard up to bring it into bootloader mode.  Alternatively, some keyboards have a reset button the back.
+- Keychron and other keyboards will have ways of getting into bootloader without opening your keyboard.  The most common is to have nothing at all to help, and apart from that, there maybe two VIAs visible when you remove the keyboard you can connect together with tweezers or a similar instrument while plugging the keyboard in to bring it into bootloader mode.  Alternatively, some keyboards have a reset button the back.
 - For SN32F248 chips, short pin 3 to ground while plugging the keyboard in.  No lights should turn on, and the Sonix Flasher should indicate the keyboard is in bootloader mode.  Refer to this diagram.
 ![Screenshot from 2022-05-25 13-27-24](https://user-images.githubusercontent.com/107945489/186056481-1e7845b9-d3ef-4016-bbf6-ac647724a032.png)
 
