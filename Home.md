@@ -28,6 +28,7 @@ Edit `rules.mk` in your your keyboard directory and add `OPENRGB_ENABLE = yes`, 
 Open OpenRGB, go to the settings tab, and click the QMK settings tab on the left side.
 Enter in your keyboard PID and VID like 0C45 and 5004.
 Restart OpenRGB.
+![image](https://user-images.githubusercontent.com/107945489/186057762-48c1ff2f-af27-4104-8d38-cecaf7ae87ae.png)
 
 #### VIA is not working.
 - If you've compiled a VIA `keymap` and VIA/VIAL hangs when detecting your keyboard, you may need to check out an earlier version of SonixQMK for it to work.  This probably cannot be copy and pasted and still work.
