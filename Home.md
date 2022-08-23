@@ -10,7 +10,7 @@
 ### How do I get into the bootloader?
 ### What firmware can I use for my Tecware Phantom 87?
 ### X keyboard has the same MCU and number of keys as my keyboard.  Can I flash its firmware?
----------------------------
+
 # Frequently Asked Questions
 ## What's a horrible knot?
 See [this](https://youtu.be/CLnADKgurvc?t=50) video for an explanation.  See the image below for a summary.
