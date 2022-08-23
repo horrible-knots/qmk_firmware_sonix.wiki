@@ -30,4 +30,4 @@ cd ~/qmk_firmware
 git checkout 96d0671481abb3b9c751a1e35b558a86c55d9d92
 make git-submodule
 ```
-Then recompile the firmware.
+Then recompile the firmware.  Use the json file in the keyboard directory to sideload into VIA/VIAL.
