@@ -45,7 +45,7 @@ make git-submodule
 Then recompile the firmware.  Use the json file in the keyboard directory to sideload into VIA/VIAL.
 
 ### Lighting with VIA
-Add this to your via json.  Make sure it matches the lighting effects you have enabled if you want the names to match.  Note that this is sort of a hack, because it will control the rgb matrix lighting even though it specifies "underglow" here.
+Add this to your via json.  Probably need to make sure it matches the lighting effects you have enabled.  Note that this is sort of a hack, because it will control the rgb matrix lighting even though it specifies "underglow" and "rgblight" here.
 ```
 	"lighting": {
 		"extends": "qmk_rgblight",
