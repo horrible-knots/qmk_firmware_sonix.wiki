@@ -5,12 +5,14 @@
 ### Help, I'm a noob.
 ### Sonix Flasher doesn't detect my keyboard.
 ### OpenRGB is not working.
-### VIA is not working.
-### Lighting with VIA
-### How do I get into the bootloader?
-### How do I get back to stock firmware?
-### What firmware can I use for my Tecware Phantom 87?
-### X keyboard has the same MCU and number of keys as my keyboard.  Can I flash its firmware?
+- ### VIA
+  -  #### VIA is not working.
+  -  #### Lighting with VIA
+- ### Bootloader
+  -  ### How do I get into the bootloader?
+  -  ### How do I get back to stock firmware?
+  -  ### What firmware can I use for my Tecware Phantom 87?
+  -  ### X keyboard has the same MCU and number of keys as my keyboard.  Can I flash its firmware?
 
 ## Help, I'm a noob.
 Start by installing the QMK MSYS environment and doing 'qmk setup' on the SonixQMK tree as described at https://sonixqmk.github.io/SonixDocs/install/.
@@ -33,7 +35,7 @@ Enter in your keyboard PID and VID like 0C45 and 5004.
 Save and restart OpenRGB.
 ![image](https://user-images.githubusercontent.com/107945489/186057857-4b435337-1191-41bb-a0dc-462f75dcb9c2.png)
 
-## VIA is not working.
+### VIA is not working.
 - If you've compiled a VIA `keymap` and VIA/VIAL hangs when detecting your keyboard, you may need to check out an earlier version of SonixQMK for it to work.
 ```
 
