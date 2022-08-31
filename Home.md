@@ -10,6 +10,7 @@
   -  #### Lighting with VIA
 - ### Bootloader
   -  ### How do I get into the bootloader?
+  -  ### Why can't I click "Reboot to bootloader" after installing QMK?
   -  ### How do I get back to stock firmware?
   -  ### What firmware can I use for my Tecware Phantom 87?
   -  ### X keyboard has the same MCU and number of keys as my keyboard.  Can I flash its firmware?
@@ -76,6 +77,9 @@ Then recompile the firmware.  Use the json file in the keyboard directory to sid
 
 ## How do I get back to stock firmware?
 A compilation of stock firmwares can be found at https://github.com/SonixQMK/Mechanical-Keyboard-Database.
+
+### Why can't I click "Reboot to bootloader" in the sonix-flasher after installing QMK?
+This is intentional to prevent malicious programs from breaking your keyboard.  See the question about getting to the bootloader, above.
 
 ## What firmware can I use for my Tecware Phantom 87?
 It has been said that the GMMK TKL firmware will work for it.  Please see the following FGA.
