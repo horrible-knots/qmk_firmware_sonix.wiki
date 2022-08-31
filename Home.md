@@ -35,7 +35,7 @@ Enter in your keyboard PID and VID like 0C45 and 5004.
 Save and restart OpenRGB.
 ![image](https://user-images.githubusercontent.com/107945489/186057857-4b435337-1191-41bb-a0dc-462f75dcb9c2.png)
 
-### VIA is not working.
+## VIA is not working.
 - If you've compiled a VIA `keymap` and VIA/VIAL hangs when detecting your keyboard, you may need to check out an earlier version of SonixQMK for it to work.
 ```
 
@@ -46,8 +46,8 @@ make git-submodule
 ```
 Then recompile the firmware.  Use the json file in the keyboard directory to sideload into VIA/VIAL.
 
-### Lighting with VIA
-Add this to your via json.  Probably need to make sure it matches the lighting effects you have enabled.  Note that this is sort of a hack, because it will control the rgb matrix lighting even though it specifies "underglow" and "rgblight" here.
+## Lighting with VIA
+- Add this to your via json.  Probably need to make sure it matches the lighting effects you have enabled.  Note that this is sort of a hack, because it will control the rgb matrix lighting even though it specifies "underglow" and "rgblight" here.
 ```
 	"lighting": {
 		"extends": "qmk_rgblight",
@@ -67,7 +67,11 @@ Add this to your via json.  Probably need to make sure it matches the lighting e
 - For SN32F248 chips, short pin 3 to ground while plugging the keyboard in.  No lights should turn on, and the Sonix Flasher should indicate the keyboard is in bootloader mode.  Refer to this diagram.
 ![Screenshot from 2022-05-25 13-27-24](https://user-images.githubusercontent.com/107945489/186056481-1e7845b9-d3ef-4016-bbf6-ac647724a032.png)
 
-- For SN32F268 chips, I don't know.  Maybe short pin 25 while plugging in the keyboard.
+- For SN32F268 chips, You should have the jumploader flashed and holding the escape key while plugging the keyboard in should go to bootloader.  The following may be wrong or incomplete.
+- If it's bricked, you'll need to do the following.
+  - Connect a programmer to the SWDIO and SWDCLK and Ground.  If you're using a fake st-link v2, you'll also need to connect the 5.0v to a + voltage source.  The USB cable is suitable power source to connect to.  Note that the st-link won't be able to power the keyboard all alone, and while powering something with two sources at once is inadvisable, the fake st-link v2 requires it.  It also means you'll need to disconnect the st-link and keyboard if you want to reset the keyboard. 
+  - Hold reset to ground and flash your jumploader with a command like `st-flash --area=main  --connect-under-reset write /path/to/jumploader.bin 0`
+  - I don't have a 268F keyboard to give more detailed instructions.
 ![Screenshot from 2022-07-27 19-49-22](https://user-images.githubusercontent.com/107945489/186057349-631c9c82-8b6f-4be4-88bf-f37e8d4b31f0.png)
 
 ## How do I get back to stock firmware?
