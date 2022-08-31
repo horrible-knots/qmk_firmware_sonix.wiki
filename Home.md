@@ -6,6 +6,7 @@
 ### Sonix Flasher doesn't detect my keyboard.
 ### OpenRGB is not working.
 ### VIA is not working.
+### Lighting with VIA
 ### How do I get into the bootloader?
 ### How do I get back to stock firmware?
 ### What firmware can I use for my Tecware Phantom 87?
@@ -35,11 +36,28 @@ Save and restart OpenRGB.
 ## VIA is not working.
 - If you've compiled a VIA `keymap` and VIA/VIAL hangs when detecting your keyboard, you may need to check out an earlier version of SonixQMK for it to work.
 ```
+
+
 cd ~/qmk_firmware
 git checkout 96d0671481abb3b9c751a1e35b558a86c55d9d92
 make git-submodule
 ```
 Then recompile the firmware.  Use the json file in the keyboard directory to sideload into VIA/VIAL.
+
+### Lighting with VIA
+Add this to your via json.  Make sure it matches the lighting effects you have enabled if you want the names to match.  Note that this is sort of a hack, because it will control the rgb matrix lighting even though it specifies "underglow" here.
+```
+	"lighting": {
+		"extends": "qmk_rgblight",
+		"underglowEffects": [ [ "None", 0 ], [ "SOLID_COLOR", 1 ], [ "ALPHAS_MODS", 1 ], [ "GRADIENT_UP_DOWN", 1 ], [ "GRADIENT_LEFT_RIGHT", 1 ], [ "BREATHING", 1 ],
+      		[ "BAND_SAT", 1 ], [ "BAND_VAL", 1 ], [ "BAND_PINWHEEL_SAT", 1 ], [ "BAND_PINWHEEL_VAL", 1 ], [ "BAND_SPIRAL_SAT", 1 ], [ "BAND_SPIRAL_VAL", 1 ], [ "CYCLE_ALL", 1 ], [ "CYCLE_LEFT_RIGHT", 1 ],
+      		[ "CYCLE_UP_DOWN", 1 ], [ "CYCLE_OUT_IN", 1 ], [ "CYCLE_OUT_IN_DUAL", 1 ], [ "RAINBOW_MOVING_CHEVRON", 1 ], [ "CYCLE_PINWHEEL", 1 ], [ "CYCLE_SPIRAL", 1 ], [ "DUAL_BEACON", 1 ], [ "RAINBOW_BEACON", 1 ],
+      		[ "RAINBOW_PINWHEELS", 1 ], [ "RAINDROPS", 1 ], [ "JELLYBEAN_RAINDROPS", 1 ], [ "HUE_BREATHING", 1 ], [ "HUE_PENDULUM", 1 ], [ "HUE_WAVE", 1 ], ["PIXEL_FRACTAL", 1], ["PIXEL_RAIN", 1],
+      		[ "TYPING_HEATMAP", 1 ], [ "DIGITAL_RAIN", 1 ], [ "SOLID_REACTIVE_SIMPLE", 1 ], [ "SOLID_REACTIVE", 1 ], [ "SOLID_REACTIVE_WIDE", 1 ], [ "SOLID_REACTIVE_MULTIWIDE", 1 ], [ "SOLID_REACTIVE_CROSS", 1 ],
+      		[ "SOLID_REACTIVE_MULTICROSS", 1 ], [ "SOLID_REACTIVE_NEXUS", 1 ], [ "SOLID_REACTIVE_MULTINEXUS", 1 ], [ "SPLASH", 1 ], [ "MULTISPLASH", 1 ], [ "SOLID_SPLASH", 1 ], [ "SOLID_MULTISPLASH", 1 ] ], 
+      		"supportedLightingValues": [ 128, 129, 131 ] 
+	},
+```
 
 ## How do I get into the bootloader?
 - If you are using QMK, Fn+Esc is the normal way to get into the bootloader.  If it doesn't work, consult your keymap.c file and search for the QK_BOOT or BOOT keycodes.
