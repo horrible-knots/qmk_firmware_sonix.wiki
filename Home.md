@@ -25,7 +25,8 @@ Start by installing the QMK MSYS environment and doing 'qmk setup' on the SonixQ
 ```
 cd qmk_firmware
 rm -r keyboards
-git checkout keyboards/my_brand```
+git checkout keyboards/my_brand
+```
     Where my_brand is something like keychron, redragon, and so on. 
 
 ## Sonix Flasher doesn't detect my keyboard
