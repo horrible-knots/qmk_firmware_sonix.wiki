@@ -22,7 +22,6 @@ Start by installing the QMK MSYS environment and doing 'qmk setup' on the SonixQ
 ## How to compile your very own QMK.
   - Follow the steps in the [Official Install Instructions](https://sonixqmk.github.io/SonixDocs/install/)
   - If you're using Windows, you're going to get an error and make.exe will crash.  To fix it, you'll need to delete all the keyboards then restore the ones you want to compile.  
-    - 
 ```
 cd qmk_firmware
 rm -r keyboards
