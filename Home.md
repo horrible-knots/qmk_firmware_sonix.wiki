@@ -27,7 +27,7 @@ cd qmk_firmware
 rm -r keyboards
 git checkout keyboards/my_brand
 ```
-    Where my_brand is something like keychron, redragon, and so on. 
+Where my_brand is something like keychron, redragon, and so on. 
 
 ## Sonix Flasher doesn't detect my keyboard
 Keyboard manufacturers change layouts and MCUs used for their keyboards between revision or even with a single revision.  If your keyboard is not recognized by the [Sonix Flasher](https://github.com/SonixQMK/sonix-flasher), then it probably isn't a SONiX keyboard.  Congratulations.
