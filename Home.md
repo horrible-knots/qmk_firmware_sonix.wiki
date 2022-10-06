@@ -3,6 +3,7 @@
 - List item 2
   - Sub-item 2.1
 ### Help, I'm a noob.
+### How to compile your very own QMK.
 ### Sonix Flasher doesn't detect my keyboard.
 ### OpenRGB is not working.
 - ### VIA
@@ -17,6 +18,16 @@
 
 ## Help, I'm a noob.
 Start by installing the QMK MSYS environment and doing 'qmk setup' on the SonixQMK tree as described at https://sonixqmk.github.io/SonixDocs/install/.
+
+## How to compile your very own QMK.
+  - Follow the steps in the [Official Install Instructions](https://sonixqmk.github.io/SonixDocs/install/)
+  - If you're using Windows, you're going to get an error and make.exe will crash.  To fix it, you'll need to delete all the keyboards then restore the ones you want to compile.  
+    - ```
+cd qmk_firmware
+rm -r keyboards
+git checkout keyboards/my_brand
+```
+    Where my_brand is something like keychron, redragon, and so on. 
 
 ## Sonix Flasher doesn't detect my keyboard
 Keyboard manufacturers change layouts and MCUs used for their keyboards between revision or even with a single revision.  If your keyboard is not recognized by the [Sonix Flasher](https://github.com/SonixQMK/sonix-flasher), then it probably isn't a SONiX keyboard.  Congratulations.
