@@ -3,7 +3,7 @@
 - List item 2
   - Sub-item 2.1
 ### Help, I'm a noob.
-### How to compile your very own QMK.
+### Special issues when compiling on Windows.
 ### Sonix Flasher doesn't detect my keyboard.
 ### OpenRGB is not working.
 - ### VIA
@@ -19,8 +19,7 @@
 ## Help, I'm a noob.
 Start by installing the QMK MSYS environment and doing 'qmk setup' on the SonixQMK tree as described at https://sonixqmk.github.io/SonixDocs/install/.
 
-## How to compile your very own QMK.
-  - Follow the steps in the [Official Install Instructions](https://sonixqmk.github.io/SonixDocs/install/).
+## Special issues when compiling on Windows.
   - If you're using Windows, you're going to get an error when you run `qmk compile` and make.exe will crash.  To fix it, you'll need to delete all the keyboards then restore the ones you want to compile.  
 ```
 cd qmk_firmware
