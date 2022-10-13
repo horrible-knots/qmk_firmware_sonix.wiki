@@ -5,16 +5,17 @@
 ### Help, I'm a noob.
 ### Special issues when compiling on Windows.
 ### Sonix Flasher doesn't detect my keyboard.
+### How to OpenRGB.
 ### OpenRGB is not working.
-- ### VIA
-  -  #### VIA is not working.
-  -  #### Lighting with VIA
-- ### Bootloader
-  -  ### How do I get into the bootloader?
-  -  ### Why can't I click "Reboot to bootloader" after installing QMK?
-  -  ### How do I get back to stock firmware?
-  -  ### What firmware can I use for my Tecware Phantom 87?
-  -  ### X keyboard has the same MCU and number of keys as my keyboard.  Can I flash its firmware?
+### VIA
+-  #### VIA is not working.
+-  #### Lighting with VIA.
+### Bootloader
+-  #### How do I get into the bootloader?
+-  #### Why can't I click "Reboot to bootloader" after installing QMK?
+-  #### How do I get back to stock firmware?
+-  #### What firmware can I use for my Tecware Phantom 87?
+-  #### X keyboard has the same MCU and number of keys as my keyboard.  Can I flash its firmware?
 
 ## Help, I'm a noob.
 Start by installing the QMK MSYS environment and doing 'qmk setup' on the SonixQMK tree as described at https://sonixqmk.github.io/SonixDocs/install/.
@@ -30,6 +31,15 @@ Where `my_brand` is something like `keychron`, `redragon`, and so on.
 
 ## Sonix Flasher doesn't detect my keyboard
 Keyboard manufacturers change layouts and MCUs used for their keyboards between revision or even with a single revision.  If your keyboard is not recognized by the [Sonix Flasher](https://github.com/SonixQMK/sonix-flasher), then it probably isn't a SONiX keyboard.  Congratulations.
+## How to OpenRGB.
+- You need to checkout the sn32_master_openrgb branch and add `OPENRGB_ENABLE = yes` to your `rules.mk`
+```
+cd ~/qmk_firmware
+git checkout snn32_master_openrgb 
+make git-submodule
+(edit rules.mk)
+(compile and flash)
+```
 
 ## OpenRGB is not working.
 - Two things are necessary for OpenRGB to work.  It has to be enabled in the firmware, and in the OpenRGB software itself.
