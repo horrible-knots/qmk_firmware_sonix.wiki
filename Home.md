@@ -24,8 +24,10 @@ Start by installing the QMK MSYS environment and doing 'qmk setup' on the SonixQ
   - If you're using Windows, you're going to get an error when you run `qmk compile` and make.exe will crash.  To fix it, you'll need to delete all the keyboards then restore the ones you want to compile.  
 ```
 cd qmk_firmware
+(if you've made changes you want to save, run `git stash`)
 rm -r keyboards
 git checkout keyboards/my_brand
+(if you've made changes you want to now restore, run `git stash pop`)
 ```
 Where `my_brand` is something like `keychron`, `redragon`, and so on. 
 
