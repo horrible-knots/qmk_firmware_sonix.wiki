@@ -13,6 +13,7 @@
 ### Bootloader
 -  #### How do I get into the bootloader?
 -  #### Why can't I click "Reboot to bootloader" after installing QMK?
+-  #### How do I flash a SN32F248 MCU?
 -  #### How do I get back to stock firmware?
 -  #### What firmware can I use for my Tecware Phantom 87?
 -  #### X keyboard has the same MCU and number of keys as my keyboard.  Can I flash its firmware?
@@ -96,6 +97,9 @@ Then recompile the firmware.  Use the json file in the keyboard directory to sid
   - Hold reset to ground and flash your jumploader with a command like `st-flash --area=main  --connect-under-reset write /path/to/jumploader.bin 0`
   - I don't have a 268F keyboard to give more detailed instructions.
 ![Screenshot from 2022-07-27 19-49-22](https://user-images.githubusercontent.com/107945489/186057349-631c9c82-8b6f-4be4-88bf-f37e8d4b31f0.png)
+
+## How do I flash a SN32F248 MCU?
+You have to use the manufacturer-provided ISP flasher.  An example file name is SONiX_USB_MCU_ISP_Tool_V2.3.2.1.exe.
 
 ## How do I get back to stock firmware?
 A compilation of stock firmwares can be found at https://github.com/SonixQMK/Mechanical-Keyboard-Database.
