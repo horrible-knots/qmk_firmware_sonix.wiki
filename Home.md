@@ -38,7 +38,7 @@ Keyboard manufacturers change layouts and MCUs used for their keyboards between 
 - You need to checkout the sn32_master_openrgb branch and add `OPENRGB_ENABLE = yes` to your `rules.mk`
 ```
 cd ~/qmk_firmware
-git checkout snn32_master_openrgb 
+git checkout sn32_master_openrgb 
 make git-submodule
 (edit rules.mk)
 (compile and flash)
